@@ -198,3 +198,20 @@ The React application runs at `http://localhost:5173`.
 The goal of Rentora is to build a practical rental marketplace that handles the complete process, from product listing and discovery to booking, payments, availability management, and returns.
 
 The main focus is on building a reliable backend with proper database design, secure APIs, booking conflict prevention, payment handling, and role-based access control.
+
+### Development Activities Using Code0 – Rentora
+
+1. Application Understanding and Architecture**
+Used Code0 to understand the project requirements, break down the application into customer, owner, and admin modules, and plan the frontend and backend architecture. I independently reviewed the folder structure, API flow, and database relationships. This helped establish a clear development structure before implementation.
+
+2. Backend API Development
+Used Code0 to assist in creating Express.js REST APIs for authentication, product listings, bookings, payments, and dashboard operations. I verified the API responses, request validation, authentication middleware, and error handling using Postman. This helped speed up API development while maintaining consistent endpoint structures.
+
+3. Database Design and Integration
+Used Code0 to assist with designing MongoDB schemas and integrating Mongoose models for users, products, categories, bookings, payments, and transactions. I independently checked schema relationships, validation rules, indexes, and database operations. This resulted in a structured database design that supports the marketplace workflows.
+
+4. Booking Logic and Payment Integration
+Used Code0 to assist with implementing booking availability checks, overlapping date validation, atomic locking, rental price calculations, and Stripe PaymentIntents. I independently tested booking conflicts, payment status updates, webhook verification, and cancellation scenarios. This helped improve booking reliability and payment workflow handling.
+
+5. Debugging, Refactoring and Testing
+Used Code0 to identify potential issues, improve existing code, and assist in writing backend tests using Vitest, Supertest, and mongodb-memory-server. I independently ran the tests, checked API behavior, and verified edge cases. This improved code consistency, reduced development issues, and made the backend easier to maintain.
